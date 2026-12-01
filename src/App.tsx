@@ -9,7 +9,6 @@ const translations = {
     metaDescription:
       'Agnan Innovations brings research, science, technology and student-focused STEM learning together in Tamil Nadu.',
     topLine: 'Curiosity into capability, for every generation.',
-    callAgnan: 'Call Agnan',
     homeLabel: 'Agnan Innovations home',
     navigationLabel: 'Main navigation',
     nav: {
@@ -189,7 +188,6 @@ const translations = {
     metaDescription:
       'தமிழ்நாட்டில் ஆராய்ச்சி, அறிவியல், தொழில்நுட்பம் மற்றும் மாணவர் மைய STEM கற்றலை ஒருங்கிணைக்கும் அக்னான் இனோவேஷன்ஸ்.',
     topLine: 'ஒவ்வொரு தலைமுறையின் ஆர்வத்தையும் திறனாக மாற்றுவோம்.',
-    callAgnan: 'அக்னானை அழைக்கவும்',
     homeLabel: 'அக்னான் இனோவேஷன்ஸ் முகப்பு',
     navigationLabel: 'முதன்மை வழிசெலுத்தல்',
     nav: {
@@ -397,7 +395,6 @@ type IconName =
   | 'menu'
   | 'close'
   | 'pin'
-  | 'phone'
   | 'mail'
 
 function Icon({ name, className = '' }: { name: IconName; className?: string }) {
@@ -471,9 +468,6 @@ function Icon({ name, className = '' }: { name: IconName; className?: string }) 
         <circle cx="12" cy="10" r="2.2" />
       </>
     ),
-    phone: (
-      <path d="M7 3H5a2 2 0 0 0-2 2c0 8.8 7.2 16 16 16a2 2 0 0 0 2-2v-2l-5-2-2 3a14 14 0 0 1-7-7l3-2-2-5Z" />
-    ),
     mail: (
       <>
         <rect x="3" y="5" width="18" height="14" rx="2" />
@@ -530,7 +524,6 @@ function App() {
       <div className="topline">
         <div className="container topline-inner">
           <span>{t.topLine}</span>
-          <a href="tel:+919786300919">{t.callAgnan} <span>+91 97863 00919</span></a>
         </div>
       </div>
 
@@ -772,7 +765,6 @@ function App() {
               <p>{t.contactIntro}</p>
               <div className="contact-details">
                 <a href="mailto:info@agnaninnovations.com"><span><Icon name="mail" /></span>info@agnaninnovations.com</a>
-                <a href="tel:+919786300919"><span><Icon name="phone" /></span>+91 97863 00919</a>
                 <div className="address-line">
                   <span><Icon name="pin" /></span>
                   <span>{t.address}</span>
